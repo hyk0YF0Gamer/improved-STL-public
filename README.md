@@ -9,8 +9,8 @@ my hand-made STL for C++(public)
 
 ### vector_mine.h:
 
-$\operatorname{back}:$
+$\text{back}:$
 request for the rightest element
 
-$\operatorname{front}:$
+$\text{front}:$
 request for the leftest element
