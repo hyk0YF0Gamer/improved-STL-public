@@ -3,18 +3,14 @@ my hand-made STL for C++(public)
 
 <!--no copying,no stealing,no cheating-->
 
-### how to use it
+## how to use it
 
 ***
 
-##### vector_mine.h:
+### vector_mine.h:
 
-$\le \ge \min$
-
-:::info[back]
+$\operatorname{back}:$
 request for the rightest element
-:::
 
-:::info[front]
+$\operatorname{front}:$
 request for the leftest element
-:::
